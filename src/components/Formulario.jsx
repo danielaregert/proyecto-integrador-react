@@ -22,7 +22,7 @@ const Formulario = () => {
         { /* Campo precio */}
         { /* Campo botones */} 
         <div className="flex gap-3">
-            <button className="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 cursor-pointer">Cargar o editar</button>
+            <button className="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 cursor-pointer">Cargar o editar</button>
             <button className="bg-red-500  text-white px-4 py-2 rounded-lg hover:bg-red-600 cursor-pointer">Reiniciar</button>
         </div>
     </form>
